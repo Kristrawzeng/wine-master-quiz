@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>杯酒人生 | 今日，你就是下一位投資傳奇！</title>
+  <meta name="description" content="掃碼測試：今日你就是巴菲特、林奇、索羅斯，定格雷厄姆！">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- 封面頁 -->
+    <section id="cover" class="screen active">
+      <div class="cover-inner">
+        <div class="logo-emoji">🍷</div>
+        <h1 class="brand">杯酒人生</h1>
+        <p class="brand-sub">A Glass of Investment Wisdom</p>
+        <div class="cover-title">
+          <p class="cover-q">今日，你就是下一位投資傳奇！</p>
+          <p class="cover-desc">4 條問題，揭曉你係邊位投資大師<br>揀啱酒，影張相，晒俾全世界睇</p>
+        </div>
+        <button id="startBtn" class="btn-primary">開始測試 →</button>
+        <p class="cover-foot">#杯酒人生 #年度創作者大會</p>
+      </div>
+    </section>
+
+    <!-- 問卷頁 -->
+    <section id="quiz" class="screen">
+      <div class="quiz-inner">
+        <div class="progress">
+          <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+          <span id="progressText" class="progress-text">1 / 4</span>
+        </div>
+        <div id="questionArea"></div>
+        <div class="quiz-nav">
+          <button id="prevBtn" class="btn-ghost">← 上一題</button>
+          <button id="nextBtn" class="btn-primary" disabled>下一題 →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 結果頁 -->
+    <section id="result" class="screen">
+      <div class="result-inner">
+        <div id="resultCard" class="result-card">
+          <div class="card-top">
+            <span class="card-brand">杯酒人生</span>
+            <span class="card-emoji" id="rEmoji">🌊</span>
+          </div>
+          <div class="card-body">
+            <p class="card-wine-type" id="rWineType">探索派 · 變局玩家</p>
+            <h2 class="card-headline" id="rHeadline">今日你就是索羅斯！</h2>
+            <div class="card-nickname">
+              <span class="nickname-cn" id="rNickname">市場變局操盤手</span>
+              <span class="nickname-en" id="rNicknameEn">THE GAME CHANGER</span>
+            </div>
+            <div class="card-quote" id="rQuote">「市場變，我就變；風向轉，我轉得仲快。」</div>
+            <p class="card-desc" id="rDesc">你係天生的探索者，唔怕未知，敢於轉向。</p>
+            <div class="card-badge" id="rBadge">專屬封號：永遠唔會俾市場 FOMO 的人。</div>
+            <div class="card-tags">
+              <span class="tag">#杯酒人生</span>
+              <span class="tag" id="rTag">#我是索羅斯</span>
+              <span class="tag">#年度創作者大會</span>
+            </div>
+          </div>
+          <div class="card-bottom">掃碼測你嘅大師人格</div>
+        </div>
+        <div class="result-actions">
+          <button id="downloadBtn" class="btn-primary">📥 下載結果卡</button>
+          <button id="retryBtn" class="btn-ghost">↻ 再玩一次</button>
+        </div>
+        <p class="result-tip">下載後即可分享到 牛牛圈／IG／X／YouTube 等社媒平台</p>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
