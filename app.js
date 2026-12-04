@@ -41,18 +41,20 @@ const QUESTIONS = [
 
 // ============ 大師人格資料 ============
 const MASTERS = {
-  soros: {
+  soros: {  // 動能派 · 威廉·歐尼爾（原第三選項對應，保留 key 方便計分）
     emoji: '🌊',
-    wineType: '探索派 · 變局玩家',
-    name: '索羅斯',
-    nameEn: 'George Soros',
-    nickname: '市場變局操盤手',
-    nicknameEn: 'THE GAME CHANGER',
-    headline: '你就是索羅斯傳人！',
-    quote: '「市場變，我就變；風向轉，我轉得仲快。」',
-    desc: '你係天生的探索者，唔怕未知，敢於轉向。',
-    badge: '永遠唔會俾市場 FOMO 的人。',
-    tag: '#我是索羅斯',
+    wineType: '動能派 · 突破獵人',
+    name: '威廉·歐尼爾',
+    nameEn: 'William O\'Neil',
+    wineName: 'Alsace Gewürztraminer',
+    nickname: '牛股捕手',
+    nicknameSub: '突破行情收割機',
+    nicknameEn: 'THE BREAKOUT HUNTER',
+    headline: '你就是威廉·歐尼爾傳人！',
+    quote: '「不買便宜，只買強勢；不猜市場，只跟隨突破。今晚只揀最有上升勢頭的一杯。」',
+    badge: '不追風口，只坐升浪；只跟強者同行的人',
+    category: '美股 · 港股',
+    tag: '#我是歐尼爾傳人',
     accent: '#4a90d9',
   },
   buffett: {
@@ -60,13 +62,15 @@ const MASTERS = {
     wineType: '醇香派 · 長線玩家',
     name: '巴菲特',
     nameEn: 'Warren Buffett',
+    wineName: 'Bordeaux Left Bank',
     nickname: '時間的朋友',
+    nicknameSub: '揸到世界盡頭的人',
     nicknameEn: 'THE LONG-TERM LEGEND',
     headline: '你就是巴菲特傳人！',
-    quote: '「好酒值得慢慢品，好股值得揸到老。今日這杯，Holding Period：Forever。」',
-    desc: '你係時間嘅朋友。好酒如好股，越陳越香，你信複利嘅力量。',
+    quote: '「好酒值得慢慢品，好股值得揸到老。今晚這杯，Holding Period：Forever。」',
     badge: '連品酒都堅持長線持有。',
-    tag: '#我是巴菲特',
+    category: '美股 · 港股 · ETF',
+    tag: '#我是巴菲特傳人',
     accent: '#c9a96e',
   },
   lynch: {
@@ -74,27 +78,31 @@ const MASTERS = {
     wineType: '清新派 · 機會獵人',
     name: '彼得·林奇',
     nameEn: 'Peter Lynch',
+    wineName: 'Mosel Riesling',
     nickname: '股市尋寶王',
+    nicknameSub: '行街都識搵 Alpha 的人',
     nicknameEn: 'THE OPPORTUNITY HUNTER',
     headline: '你就是彼得·林奇傳人！',
     quote: '「行過超市都可以發現倍升股，飲杯酒都要研究下有咩新機會。」',
-    desc: '你係生活嘅觀察者。從身邊發現機會，平凡裡見不平凡。',
-    badge: '生活處處有 Alpha 的人。',
-    tag: '#我是林奇',
+    badge: '生活處處有 Alpha',
+    category: '港股 · 美股 · 基金',
+    tag: '#我是林奇傳人',
     accent: '#d9605f',
   },
-  graham: {
+  graham: {  // 趨勢派 · 傑西·李佛摩（原第四選項對應，保留 key 方便計分）
     emoji: '🧊',
-    wineType: '舒適派 · 安全邊際大師',
-    name: '格雷厄姆',
-    nameEn: 'Benjamin Graham',
-    nickname: '風險管理之神',
-    nicknameEn: 'THE MARGIN OF SAFETY',
-    headline: '你就是格雷厄姆傳人！',
-    quote: '「別人追求刺激，我追求安全邊際。飲酒都要有 Buffer。」',
-    desc: '你係理性嘅價值投資者。計好先出手，最啱自己嘅先係最好。',
-    badge: '全場最有風險意識的人。',
-    tag: '#我是格雷厄姆',
+    wineType: '趨勢派 · 市場狙擊手',
+    name: '傑西·李佛摩',
+    nameEn: 'Jesse Livermore',
+    wineName: 'Burgundy Village Pinot Noir',
+    nickname: '華爾街大空頭',
+    nicknameSub: '最懂市場脾氣的人',
+    nicknameEn: 'THE MARKET MASTER',
+    headline: '你就是傑西·李佛摩傳人！',
+    quote: '「酒要慢慢品，市要慢慢看。最好的時機，往往留給最有耐性的人。」',
+    badge: '市場越瘋狂，越清醒',
+    category: '股票 · 商品 · 期貨',
+    tag: '#我是李佛摩傳人',
     accent: '#6fa8a0',
   },
 };
@@ -208,11 +216,13 @@ function showResult() {
   document.getElementById('rEmoji').textContent = m.emoji;
   document.getElementById('rWineType').textContent = m.wineType;
   document.getElementById('rHeadline').textContent = m.headline;
+  document.getElementById('rWineName').textContent = m.wineName;
   document.getElementById('rNickname').textContent = m.nickname;
+  document.getElementById('rNicknameSub').textContent = m.nicknameSub;
   document.getElementById('rNicknameEn').textContent = m.nicknameEn;
   document.getElementById('rQuote').textContent = m.quote;
-  document.getElementById('rDesc').textContent = m.desc;
   document.getElementById('rBadge').textContent = '專屬封號：' + m.badge;
+  document.getElementById('rCategory').textContent = '擅長品類：' + m.category;
   document.getElementById('rTag').textContent = m.tag;
 
   showScreen('result');

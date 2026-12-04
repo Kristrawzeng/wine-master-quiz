@@ -21,10 +21,10 @@
   <script src="https://cdn.jsdelivr.net/npm/html-to-image@1.11.11/dist/html-to-image.min.js"></script>
   <script>
     const MASTERS = {
-      soros: { emoji: '🌊', wineType: '探索派 · 變局玩家', headline: '你就是索羅斯傳人！', nickname: '市場變局操盤手', nicknameEn: 'THE GAME CHANGER', quote: '「市場變，我就變；風向轉，我轉得仲快。」', desc: '你係天生的探索者，唔怕未知，敢於轉向。', badge: '永遠唔會俾市場 FOMO 的人。', tag: '#我是索羅斯' },
-      buffett: { emoji: '🥃', wineType: '醇香派 · 長線玩家', headline: '你就是巴菲特傳人！', nickname: '時間的朋友', nicknameEn: 'THE LONG-TERM LEGEND', quote: '「好酒值得慢慢品，好股值得揸到老。今日這杯，Holding Period：Forever。」', desc: '你係時間嘅朋友。好酒如好股，越陳越香，你信複利嘅力量。', badge: '連品酒都堅持長線持有。', tag: '#我是巴菲特' },
-      lynch: { emoji: '🍷', wineType: '清新派 · 機會獵人', headline: '你就是彼得·林奇傳人！', nickname: '股市尋寶王', nicknameEn: 'THE OPPORTUNITY HUNTER', quote: '「行過超市都可以發現倍升股，飲杯酒都要研究下有咩新機會。」', desc: '你係生活嘅觀察者。從身邊發現機會，平凡裡見不平凡。', badge: '生活處處有 Alpha 的人。', tag: '#我是林奇' },
-      graham: { emoji: '🧊', wineType: '舒適派 · 安全邊際大師', headline: '你就是格雷厄姆傳人！', nickname: '風險管理之神', nicknameEn: 'THE MARGIN OF SAFETY', quote: '「別人追求刺激，我追求安全邊際。飲酒都要有 Buffer。」', desc: '你係理性嘅價值投資者。計好先出手，最啱自己嘅先係最好。', badge: '全場最有風險意識的人。', tag: '#我是格雷厄姆' },
+      soros: { emoji: '🌊', wineType: '動能派 · 突破獵人', headline: '你就是威廉·歐尼爾傳人！', wineName: 'Alsace Gewürztraminer', nickname: '牛股捕手', nicknameSub: '突破行情收割機', nicknameEn: 'THE BREAKOUT HUNTER', quote: '「不買便宜，只買強勢；不猜市場，只跟隨突破。今晚只揀最有上升勢頭的一杯。」', badge: '不追風口，只坐升浪；只跟強者同行的人', category: '美股 · 港股', tag: '#我是歐尼爾傳人' },
+      buffett: { emoji: '🥃', wineType: '醇香派 · 長線玩家', headline: '你就是巴菲特傳人！', wineName: 'Bordeaux Left Bank', nickname: '時間的朋友', nicknameSub: '揸到世界盡頭的人', nicknameEn: 'THE LONG-TERM LEGEND', quote: '「好酒值得慢慢品，好股值得揸到老。今晚這杯，Holding Period：Forever。」', badge: '連品酒都堅持長線持有。', category: '美股 · 港股 · ETF', tag: '#我是巴菲特傳人' },
+      lynch: { emoji: '🍷', wineType: '清新派 · 機會獵人', headline: '你就是彼得·林奇傳人！', wineName: 'Mosel Riesling', nickname: '股市尋寶王', nicknameSub: '行街都識搵 Alpha 的人', nicknameEn: 'THE OPPORTUNITY HUNTER', quote: '「行過超市都可以發現倍升股，飲杯酒都要研究下有咩新機會。」', badge: '生活處處有 Alpha', category: '港股 · 美股 · 基金', tag: '#我是林奇傳人' },
+      graham: { emoji: '🧊', wineType: '趨勢派 · 市場狙擊手', headline: '你就是傑西·李佛摩傳人！', wineName: 'Burgundy Village Pinot Noir', nickname: '華爾街大空頭', nicknameSub: '最懂市場脾氣的人', nicknameEn: 'THE MARKET MASTER', quote: '「酒要慢慢品，市要慢慢看。最好的時機，往往留給最有耐性的人。」', badge: '市場越瘋狂，越清醒', category: '股票 · 商品 · 期貨', tag: '#我是李佛摩傳人' },
     };
 
     const order = ['soros', 'buffett', 'lynch', 'graham'];
@@ -42,13 +42,15 @@
         <div class="card-body">
           <p class="card-wine-type">${m.wineType}</p>
           <h2 class="card-headline">${m.headline}</h2>
+          <p class="card-wine-name">${m.wineName}</p>
           <div class="card-nickname">
-            <span class="nickname-cn">${m.nickname}</span>
+            <span class="nickname-cn">人稱：${m.nickname}</span>
+            <span class="nickname-sub">${m.nicknameSub}</span>
             <span class="nickname-en">${m.nicknameEn}</span>
           </div>
           <div class="card-quote">${m.quote}</div>
-          <p class="card-desc">${m.desc}</p>
           <div class="card-badge">專屬封號：${m.badge}</div>
+          <div class="card-category">擅長品類：${m.category}</div>
           <div class="card-tags">
             <span class="tag">#杯酒人生</span>
             <span class="tag">${m.tag}</span>
