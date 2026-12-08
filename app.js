@@ -1,47 +1,47 @@
 // ============ 題目數據 ============
-// 每個選項對應一位大師 key：soros / buffett / lynch / graham
+// 每個選項對應一位大師 key：lynch / buffett / o_neil / livermore
 const QUESTIONS = [
   {
-    title: '你揀酒會點？',
+    title: '你會點揀酒？',
     options: [
-      { text: '揀未試過嘅新款', master: 'soros' },
-      { text: '揀陳年經典款', master: 'buffett' },
-      { text: '揀身邊人推薦嘅', master: 'lynch' },
-      { text: '揀最順口舒服嘅', master: 'graham' },
+      { text: '試新款，探索新驚喜', master: 'lynch' },
+      { text: '揀陳釀，經典最耐品', master: 'buffett' },
+      { text: '揀個性鮮明、一試難忘', master: 'o_neil' },
+      { text: '揀層次豐富、值得細味', master: 'livermore' },
     ],
   },
   {
     title: '持有一隻股，你嘅心態？',
     options: [
-      { text: '風向一變我就轉', master: 'soros' },
-      { text: '揸到永遠', master: 'buffett' },
-      { text: '由生活發現，信自己眼光', master: 'lynch' },
-      { text: '計好估值先入手', master: 'graham' },
+      { text: '市場方向一確認轉變，就順勢調整', master: 'livermore' },
+      { text: '揸到永遠，好公司值得長期持有', master: 'buffett' },
+      { text: '由生活發現機會，信自己眼光', master: 'lynch' },
+      { text: '強勢股繼續持有，跌穿止損位就果斷離場', master: 'o_neil' },
     ],
   },
   {
-    title: '你嘅交易頻率？',
+    title: '投資同品酒，你最講究邊種節奏？',
     options: [
-      { text: '隨市況靈活變', master: 'soros' },
-      { text: '買完就鎖入夾萬', master: 'buffett' },
-      { text: '不停搵新故事', master: 'lynch' },
-      { text: '等到平先出手', master: 'graham' },
+      { text: '等酒醒透、等趨勢明朗，唔急於一時', master: 'livermore' },
+      { text: '遇上好酒就長線珍藏，Holding Period：Forever', master: 'buffett' },
+      { text: '日日有新酒、新故事，最愛發掘潛力佳釀', master: 'lynch' },
+      { text: '專挑最有爆發力的酒款，捕捉最佳入手時機', master: 'o_neil' },
     ],
   },
   {
-    title: '今日飲完酒，你會？',
+    title: '如果侍酒師只推薦一支酒，你會點做？',
     options: [
-      { text: '探索下一間酒吧', master: 'soros' },
-      { text: '同一支酒飲到散場', master: 'buffett' },
-      { text: '問隔離飲緊咩', master: 'lynch' },
-      { text: '揀返自己熟悉嗰款', master: 'graham' },
+      { text: '追問酒莊背景、產區特色，順便發掘其他值得一試嘅酒', master: 'lynch' },
+      { text: '選擇經典名莊，相信經得起時間考驗嘅品質', master: 'buffett' },
+      { text: '先試一口，遇到令人驚艷嘅佳釀就立即入手', master: 'o_neil' },
+      { text: '唔急住決定，先觀察酒款表現，再等最佳時機', master: 'livermore' },
     ],
   },
 ];
 
 // ============ 大師人格資料 ============
 const MASTERS = {
-  soros: {  // 動能派 · 威廉·歐尼爾（原第三選項對應，保留 key 方便計分）
+  o_neil: {
     emoji: '🌊',
     wineType: '動能派 · 突破獵人',
     name: '威廉·歐尼爾',
@@ -89,7 +89,7 @@ const MASTERS = {
     tag: '#我是林奇傳人',
     accent: '#d9605f',
   },
-  graham: {  // 趨勢派 · 傑西·李佛摩（原第四選項對應，保留 key 方便計分）
+  livermore: {
     emoji: '🧊',
     wineType: '趨勢派 · 市場狙擊手',
     name: '傑西·李佛摩',
@@ -202,11 +202,11 @@ document.getElementById('nextBtn').addEventListener('click', () => {
 // ============ 計分 + 顯示結果 ============
 function showResult() {
   // 計分：統計每位大師出現次數
-  const tally = { soros: 0, buffett: 0, lynch: 0, graham: 0 };
+  const tally = { lynch: 0, buffett: 0, o_neil: 0, livermore: 0 };
   state.answers.forEach(m => { tally[m]++; });
 
-  // 找出最高分；平手時按 soros > buffett > lynch > graham 優先序
-  const order = ['soros', 'buffett', 'lynch', 'graham'];
+  // 找出最高分；平手時按 buffett > lynch > o_neil > livermore 優先序
+  const order = ['buffett', 'lynch', 'o_neil', 'livermore'];
   let winner = order[0];
   order.forEach(m => {
     if (tally[m] > tally[winner]) winner = m;
