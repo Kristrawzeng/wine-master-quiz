@@ -47,11 +47,14 @@ const MASTERS = {
     name: '威廉·歐尼爾',
     nameEn: 'William O\'Neil',
     wineName: 'Alsace Gewürztraminer',
+    hashtags: ['#尋找增長股', '#留意突破與成交量', '#嚴守止蝕紀律'],
     nickname: '牛股捕手',
     nicknameSub: '突破行情收割機',
     nicknameEn: 'THE BREAKOUT HUNTER',
-    headline: '你就是威廉·歐尼爾傳人！',
+    headline: '你就是 William O\'Neil 傳人！',
     quote: '「不買便宜，只買強勢；不猜市場，只跟隨突破。今晚只揀最有上升勢頭的一杯。」',
+    ctaTitle: '聽日試一試',
+    cta: '用「Footprint Chart」觀察心水股票成交情況，再用「智能訂單」set 好止蝕！',
     badge: '不追風口，只坐升浪；只跟強者同行的人',
     category: '美股 · 港股',
     tag: '#我是歐尼爾傳人',
@@ -63,11 +66,14 @@ const MASTERS = {
     name: '巴菲特',
     nameEn: 'Warren Buffett',
     wineName: 'Bordeaux Left Bank',
+    hashtags: ['#堅守能力圈', '#研究公司點賺錢', '#耐心等待'],
     nickname: '時間的朋友',
     nicknameSub: '揸到世界盡頭的人',
     nicknameEn: 'THE LONG-TERM LEGEND',
     headline: '你就是巴菲特傳人！',
     quote: '「好酒值得慢慢品，好股值得揸到老。今晚這杯，Holding Period：Forever。」',
+    ctaTitle: '聽日試一試',
+    cta: '用「投資主題」探索熟悉行業潛力股，再用「牛牛 AI」幫你深度拆解盈利模式！',
     badge: '連品酒都堅持長線持有。',
     category: '美股 · 港股 · ETF',
     tag: '#我是巴菲特傳人',
@@ -79,11 +85,14 @@ const MASTERS = {
     name: '彼得·林奇',
     nameEn: 'Peter Lynch',
     wineName: 'Mosel Riesling',
+    hashtags: ['#生活中搵靈感', '#研究企業增長', '#睇清財務數據'],
     nickname: '股市尋寶王',
     nicknameSub: '行街都識搵 Alpha 的人',
     nicknameEn: 'THE OPPORTUNITY HUNTER',
-    headline: '你就是彼得·林奇傳人！',
+    headline: '你就是 Peter Lynch 傳人！',
     quote: '「行過超市都可以發現倍升股，飲杯酒都要研究下有咩新機會。」',
+    ctaTitle: '聽日試一試',
+    cta: '用「可視化財務數據」追蹤營收增長，再用「牛牛 AI」拆解背後嘅增長動力！',
     badge: '生活處處有 Alpha',
     category: '港股 · 美股 · 基金',
     tag: '#我是林奇傳人',
@@ -95,11 +104,14 @@ const MASTERS = {
     name: '傑西·李佛摩',
     nameEn: 'Jesse Livermore',
     wineName: 'Burgundy Village Pinot Noir',
-    nickname: '華爾街大空頭',
+    hashtags: ['#等待趨勢', '#把握時機', '#睇錯就認錯'],
+    nickname: '華爾街大淡友',
     nicknameSub: '最懂市場脾氣的人',
     nicknameEn: 'THE MARKET MASTER',
-    headline: '你就是傑西·李佛摩傳人！',
+    headline: '你就是 Jesse Livermore 傳人！',
     quote: '「酒要慢慢品，市要慢慢看。最好的時機，往往留給最有耐性的人。」',
+    ctaTitle: '聽日試一試',
+    cta: '用「Volume Profile」觀察關注股票的成交密集區間，再用「智能訂單」預先 set 離場位！',
     badge: '市場越瘋狂，越清醒',
     category: '股票 · 商品 · 期貨',
     tag: '#我是李佛摩傳人',
@@ -216,11 +228,16 @@ function showResult() {
   document.getElementById('rEmoji').textContent = m.emoji;
   document.getElementById('rWineType').textContent = m.wineType;
   document.getElementById('rHeadline').textContent = m.headline;
-  document.getElementById('rWineName').textContent = m.wineName;
+  // hashtags 三個
+  const ht = document.getElementById('rHashtags');
+  ht.innerHTML = m.hashtags.map(t => `<span class="hash-tag">${t}</span>`).join('');
   document.getElementById('rNickname').textContent = m.nickname;
   document.getElementById('rNicknameSub').textContent = m.nicknameSub;
   document.getElementById('rNicknameEn').textContent = m.nicknameEn;
+  document.getElementById('rWineName').textContent = '🍷 推薦酒風：' + m.wineName;
   document.getElementById('rQuote').textContent = m.quote;
+  document.getElementById('rCtaTitle').textContent = m.ctaTitle;
+  document.getElementById('rCta').textContent = m.cta;
   document.getElementById('rBadge').textContent = '專屬封號：' + m.badge;
   document.getElementById('rCategory').textContent = '擅長品類：' + m.category;
   document.getElementById('rTag').textContent = m.tag;
