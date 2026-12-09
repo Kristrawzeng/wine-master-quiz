@@ -238,8 +238,6 @@ function showResult() {
   document.getElementById('rQuote').textContent = m.quote;
   document.getElementById('rCtaTitle').textContent = m.ctaTitle;
   document.getElementById('rCta').textContent = m.cta;
-  document.getElementById('rBadge').textContent = '專屬封號：' + m.badge;
-  document.getElementById('rCategory').textContent = '擅長品類：' + m.category;
   document.getElementById('rTag').textContent = m.tag;
 
   showScreen('result');
