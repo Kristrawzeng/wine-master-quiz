@@ -98,6 +98,17 @@ body {
   opacity: 0.5;
   letter-spacing: 1px;
 }
+.cover-disclaimer {
+  margin-top: 32px;
+  padding: 0 8px;
+  font-size: 11px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+  opacity: 0.55;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
 
 /* ============ 按鈕 ============ */
 .btn-primary, .btn-ghost {
