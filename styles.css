@@ -373,12 +373,13 @@ body {
   text-align: left;
 }
 .record-title {
-  font-size: 11px;
+  font-family: 'Noto Serif TC', serif;
+  font-size: 14px;
+  font-weight: 700;
   color: var(--gold);
-  letter-spacing: 3px;
-  opacity: 0.85;
   margin-bottom: 8px;
-  text-align: center;
+  letter-spacing: 1px;
+  text-align: left;
 }
 .record-highlight {
   font-family: 'Noto Serif TC', serif;
@@ -390,14 +391,14 @@ body {
   -webkit-text-fill-color: transparent;
   margin-bottom: 8px;
   line-height: 1.5;
-  text-align: center;
+  text-align: left;
 }
 .record-desc {
-  font-size: 12px;
+  font-size: 13px;
   color: var(--cream);
-  opacity: 0.85;
+  opacity: 0.9;
   line-height: 1.7;
-  text-align: center;
+  text-align: left;
 }
 .cta-link {
   color: var(--gold-light);
@@ -441,13 +442,26 @@ body {
   font-size: 14px;
   font-weight: 700;
   color: var(--gold);
-  margin-bottom: 6px;
+  margin-bottom: 8px;
   letter-spacing: 1px;
 }
 .cta-text {
   font-size: 13px;
   color: var(--cream);
-  line-height: 1.6;
+  opacity: 0.9;
+  line-height: 1.7;
+}
+/* 兩個區塊副標題統一加金色小豎線標記 */
+.record-title::before,
+.cta-title::before {
+  content: '';
+  display: inline-block;
+  width: 3px;
+  height: 13px;
+  background: linear-gradient(180deg, var(--gold-light), var(--gold));
+  border-radius: 2px;
+  margin-right: 8px;
+  vertical-align: -1px;
 }
 .card-badge {
   display: inline-block;
