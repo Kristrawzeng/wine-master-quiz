@@ -364,6 +364,51 @@ body {
   letter-spacing: 2px;
   margin-bottom: 24px;
 }
+.card-record {
+  background: rgba(201,169,110,0.07);
+  border: 1px solid rgba(201,169,110,0.22);
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  text-align: left;
+}
+.record-title {
+  font-size: 11px;
+  color: var(--gold);
+  letter-spacing: 3px;
+  opacity: 0.85;
+  margin-bottom: 8px;
+  text-align: center;
+}
+.record-highlight {
+  font-family: 'Noto Serif TC', serif;
+  font-size: 17px;
+  font-weight: 900;
+  background: linear-gradient(135deg, var(--gold-light), var(--gold));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 8px;
+  line-height: 1.5;
+  text-align: center;
+}
+.record-desc {
+  font-size: 12px;
+  color: var(--cream);
+  opacity: 0.85;
+  line-height: 1.7;
+  text-align: center;
+}
+.cta-link {
+  color: var(--gold-light);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.cta-link::after {
+  content: ' ↗';
+  font-size: 10px;
+}
 .card-quote {
   font-family: 'Noto Serif TC', serif;
   font-size: 18px;

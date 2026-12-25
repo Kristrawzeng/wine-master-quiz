@@ -33,7 +33,7 @@ const QUESTIONS = [
     options: [
       { text: '追問酒莊背景、產區特色，順便發掘其他值得一試嘅酒', master: 'lynch' },
       { text: '選擇經典名莊，相信經得起時間考驗嘅品質', master: 'buffett' },
-      { text: '先試一口，遇到令人驚艷嘅佳釀就立即入手', master: 'o_neil' },
+      { text: '先試一啖，遇到令人驚艷嘅佳釀就立即入手', master: 'o_neil' },
       { text: '唔急住決定，先觀察酒款表現，再等最佳時機', master: 'livermore' },
     ],
   },
@@ -52,6 +52,8 @@ const MASTERS = {
     nicknameSub: '突破行情收割機',
     nicknameEn: 'THE BREAKOUT HUNTER',
     headline: '你就是 William O\'Neil 傳人！',
+    recordHighlight: '26 個月，投資戶口滾大 20 倍！',
+    recordDesc: '憑強勢股策略創下個人投資戶口增長紀錄，30 歲更買入紐約證券交易所席位，其後創立 CAN SLIM 投資法，專攻市場領漲股！',
     quote: '「不買便宜，只買強勢；不猜市場，只跟隨突破。今晚只揀最有上升勢頭的一杯。」',
     ctaTitle: '即刻試一試',
     cta: '用「Footprint Chart」觀察心水股票成交情況，再用「智能訂單」set 好止蝕！',
@@ -71,9 +73,11 @@ const MASTERS = {
     nicknameSub: '揸到世界盡頭的人',
     nicknameEn: 'THE LONG-TERM LEGEND',
     headline: '你就是巴菲特傳人！',
+    recordHighlight: '近 60 年，靠複利滾出 5.5 萬倍！',
+    recordDesc: '1965–2024 年，伯克希爾每股市值年複合增長達 19.9%，用時間寫下投資傳奇。',
     quote: '「好酒值得慢慢品，好股值得揸到老。今晚這杯，Holding Period：Forever。」',
     ctaTitle: '即刻試一試',
-    cta: '用「投資主題」探索熟悉行業潛力股，再用「牛牛 AI」幫你深度拆解盈利模式！',
+    cta: '用「<a class="cta-link" href="futunn://quote/concept?marketType=us">投資主題</a>」探索熟悉行業潛力股，再用「<a class="cta-link" href="futunn://url/https%3A%2F%2Fchat-ai.futunn.com%2F">牛牛 AI</a>」幫你深度拆解盈利模式！',
     badge: '連品酒都堅持長線持有。',
     category: '美股 · 港股 · ETF',
     tag: '#我是巴菲特傳人',
@@ -90,9 +94,11 @@ const MASTERS = {
     nicknameSub: '行街都識搵 Alpha 的人',
     nicknameEn: 'THE OPPORTUNITY HUNTER',
     headline: '你就是 Peter Lynch 傳人！',
+    recordHighlight: '1 萬美元，滾大至 27 萬美元！',
+    recordDesc: '掌舵麥哲倫基金期間，年均回報高達 29.2%，更將基金規模由 2,000 萬美元做大至 140 億美元，真正以眼光創造實力！',
     quote: '「行過超市都可以發現倍升股，飲杯酒都要研究下有咩新機會。」',
     ctaTitle: '即刻試一試',
-    cta: '用「可視化財務數據」追蹤營收增長，再用「牛牛 AI」拆解背後嘅增長動力！',
+    cta: '用「<a class="cta-link" href="futunn://quote/stockDetailV2?selectedType=financialreport&stockID=202597">可視化財務數據</a>」追蹤營收增長，再用「<a class="cta-link" href="futunn://url/https%3A%2F%2Fchat-ai.futunn.com%2F">牛牛 AI</a>」拆解背後嘅增長動力！',
     badge: '生活處處有 Alpha',
     category: '港股 · 美股 · 基金',
     tag: '#我是林奇傳人',
@@ -109,6 +115,8 @@ const MASTERS = {
     nicknameSub: '最懂市場脾氣的人',
     nicknameEn: 'THE MARKET MASTER',
     headline: '你就是 Jesse Livermore 傳人！',
+    recordHighlight: '六星期做淡，勁賺 300 萬美元！',
+    recordDesc: '1907 年金融恐慌期間，精準捕捉跌勢，短短六星期靠做淡賺逾 300 萬美元。別人恐慌離場，佢卻喺危機中搵到機會！',
     quote: '「酒要慢慢品，市要慢慢看。最好的時機，往往留給最有耐性的人。」',
     ctaTitle: '即刻試一試',
     cta: '用「Volume Profile」觀察關注股票的成交密集區間，再用「智能訂單」預先 set 離場位！',
@@ -235,9 +243,11 @@ function showResult() {
   document.getElementById('rNicknameSub').textContent = m.nicknameSub;
   document.getElementById('rNicknameEn').textContent = m.nicknameEn;
   document.getElementById('rWineName').textContent = '🍷 推薦酒款：' + m.wineName;
+  document.getElementById('rRecordHighlight').textContent = m.recordHighlight;
+  document.getElementById('rRecordDesc').textContent = m.recordDesc;
   document.getElementById('rQuote').textContent = m.quote;
   document.getElementById('rCtaTitle').textContent = m.ctaTitle;
-  document.getElementById('rCta').textContent = m.cta;
+  document.getElementById('rCta').innerHTML = m.cta;
   document.getElementById('rTag').textContent = m.tag;
 
   showScreen('result');
