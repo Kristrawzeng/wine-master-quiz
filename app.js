@@ -63,7 +63,7 @@ const MASTERS = {
     accent: '#4a90d9',
   },
   buffett: {
-    emoji: '🥃',
+    emoji: '🍾',
     wineType: '醇香派 · 長線玩家',
     name: '巴菲特',
     nameEn: 'Warren Buffett',
