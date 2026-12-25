@@ -256,21 +256,21 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 16px 22px;
+  padding: 10px 18px;
   background: linear-gradient(135deg, var(--wine-deep), var(--wine));
   border-bottom: 1px solid rgba(201,169,110,0.2);
 }
 .card-brand {
   font-family: 'Noto Serif TC', serif;
-  font-size: 14px;
+  font-size: 12px;
   font-weight: 700;
   color: var(--gold-light);
   letter-spacing: 4px;
 }
-.card-emoji { font-size: 28px; }
+.card-emoji { font-size: 22px; }
 
 .card-body {
-  padding: 32px 24px 24px;
+  padding: 20px 18px 14px;
   text-align: center;
   background:
     radial-gradient(ellipse at top, rgba(201,169,110,0.08) 0%, transparent 70%);
@@ -283,10 +283,10 @@ body {
   opacity: 0.8;
 }
 .card-wine-type {
-  font-size: 13px;
+  font-size: 12px;
   color: var(--gold);
   letter-spacing: 2px;
-  margin-bottom: 10px;
+  margin-bottom: 6px;
   opacity: 0.85;
 }
 .card-headline {
@@ -304,47 +304,47 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px;
-  margin-bottom: 20px;
+  gap: 6px;
+  margin-bottom: 12px;
 }
 .hash-tag {
-  font-size: 12px;
+  font-size: 10.5px;
   color: var(--gold);
   background: rgba(201,169,110,0.12);
   border: 1px solid rgba(201,169,110,0.25);
-  padding: 5px 12px;
+  padding: 3px 10px;
   border-radius: 999px;
 }
 .card-wine-name {
   font-family: 'Noto Serif TC', serif;
-  font-size: 14px;
+  font-size: 12px;
   font-style: italic;
   color: var(--ink-soft);
   letter-spacing: 1px;
-  margin-bottom: 18px;
+  margin-bottom: 12px;
 }
 .card-nickname {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 4px;
-  margin-bottom: 20px;
+  margin-bottom: 12px;
 }
 .nickname-cn {
   font-family: 'Noto Serif TC', serif;
-  font-size: 17px;
+  font-size: 15px;
   font-weight: 700;
   color: var(--cream);
 }
 .nickname-sub {
-  font-size: 13px;
+  font-size: 12px;
   color: var(--gold);
   opacity: 0.85;
 }
 .nickname-en {
-  font-size: 11px;
+  font-size: 10px;
   color: var(--gold);
-  letter-spacing: 3px;
+  letter-spacing: 2px;
   opacity: 0.7;
   margin-top: 2px;
 }
@@ -368,36 +368,36 @@ body {
   background: rgba(201,169,110,0.07);
   border: 1px solid rgba(201,169,110,0.22);
   border-radius: 14px;
-  padding: 14px 16px;
-  margin-bottom: 18px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
   text-align: left;
 }
 .record-title {
   font-family: 'Noto Serif TC', serif;
-  font-size: 14px;
+  font-size: 12.5px;
   font-weight: 700;
   color: var(--gold);
-  margin-bottom: 8px;
+  margin-bottom: 5px;
   letter-spacing: 1px;
   text-align: left;
 }
 .record-highlight {
   font-family: 'Noto Serif TC', serif;
-  font-size: 17px;
+  font-size: 15.5px;
   font-weight: 900;
   background: linear-gradient(135deg, var(--gold-light), var(--gold));
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  margin-bottom: 8px;
+  margin-bottom: 5px;
   line-height: 1.5;
   text-align: left;
 }
 .record-desc {
-  font-size: 13px;
+  font-size: 12px;
   color: var(--cream);
   opacity: 0.9;
-  line-height: 1.7;
+  line-height: 1.55;
   text-align: left;
 }
 .cta-link {
@@ -412,12 +412,12 @@ body {
 }
 .card-quote {
   font-family: 'Noto Serif TC', serif;
-  font-size: 17px;
+  font-size: 15px;
   font-weight: 500;
   color: var(--cream);
   line-height: 1.6;
-  padding: 20px 16px;
-  margin-bottom: 20px;
+  padding: 12px;
+  margin-bottom: 12px;
   border-top: 1px solid rgba(201,169,110,0.2);
   border-bottom: 1px solid rgba(201,169,110,0.2);
   position: relative;
@@ -433,23 +433,23 @@ body {
   background: linear-gradient(135deg, rgba(107,31,42,0.25), rgba(74,22,32,0.15));
   border: 1px solid rgba(201,169,110,0.3);
   border-radius: 14px;
-  padding: 14px 16px;
-  margin-bottom: 18px;
+  padding: 10px 14px;
+  margin-bottom: 12px;
   text-align: left;
 }
 .cta-title {
   font-family: 'Noto Serif TC', serif;
-  font-size: 14px;
+  font-size: 12.5px;
   font-weight: 700;
   color: var(--gold);
-  margin-bottom: 8px;
+  margin-bottom: 5px;
   letter-spacing: 1px;
 }
 .cta-text {
-  font-size: 13px;
+  font-size: 12px;
   color: var(--cream);
   opacity: 0.9;
-  line-height: 1.7;
+  line-height: 1.55;
 }
 /* 兩個區塊副標題統一加金色小豎線標記 */
 .record-title::before,
@@ -457,10 +457,10 @@ body {
   content: '';
   display: inline-block;
   width: 3px;
-  height: 13px;
+  height: 11px;
   background: linear-gradient(180deg, var(--gold-light), var(--gold));
   border-radius: 2px;
-  margin-right: 8px;
+  margin-right: 7px;
   vertical-align: -1px;
 }
 .card-badge {
@@ -507,19 +507,19 @@ body {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px;
+  gap: 6px;
 }
 .tag {
-  font-size: 12px;
+  font-size: 10.5px;
   color: var(--gold);
   background: rgba(201,169,110,0.1);
-  padding: 5px 12px;
+  padding: 4px 10px;
   border-radius: 999px;
 }
 .card-bottom {
-  padding: 14px;
+  padding: 9px;
   text-align: center;
-  font-size: 11px;
+  font-size: 10px;
   color: var(--ink-soft);
   letter-spacing: 1px;
   border-top: 1px solid rgba(201,169,110,0.15);
