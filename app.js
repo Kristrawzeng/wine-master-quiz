@@ -34,7 +34,7 @@ const QUESTIONS = [
       { text: '追問酒莊背景、產區特色，順便發掘其他值得一試嘅酒', master: 'lynch' },
       { text: '選擇經典名莊，相信經得起時間考驗嘅品質', master: 'buffett' },
       { text: '先試一啖，遇到令人驚艷嘅佳釀就立即入手', master: 'o_neil' },
-      { text: '唔急住決定，先觀察酒款表現，再等最佳時機', master: 'livermore' },
+      { text: '唔急住決定，等有offer先大舉掃貨', master: 'livermore' },
     ],
   },
 ];
