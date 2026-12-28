@@ -5,7 +5,7 @@ const QUESTIONS = [
     title: '你會點揀酒？',
     options: [
       { text: '試新款，探索新驚喜', master: 'lynch' },
-      { text: '揀陳釀，經典最耐品', master: 'buffett' },
+      { text: '揀陳釀，經典最有韻味', master: 'buffett' },
       { text: '揀個性鮮明、一試難忘', master: 'o_neil' },
       { text: '揀層次豐富、值得細味', master: 'livermore' },
     ],
